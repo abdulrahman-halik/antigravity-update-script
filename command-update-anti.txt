@@ -1,4 +1,6 @@
 1. Identify the Antigravity IDE installation:- which antigravity antigravity-ide
-2. Check the update script file:- ls -lah update-antigravity-ide.sh
-3. Give execution permission to the script:- sudo chmod 755 update-antigravity-ide.sh
-4. Execute the update script:- ./update-antigravity-ide.sh
+2. nano update-antigravity-ide.sh
+3. Check the update script file:- ls -lah update-antigravity-ide.sh
+4. Give execution permission to the script:- sudo chmod 755 update-antigravity-ide.sh
+5. Check the update script file:- ls -lah update-antigravity-ide.sh
+6. Execute the update script:- ./update-antigravity-ide.sh
